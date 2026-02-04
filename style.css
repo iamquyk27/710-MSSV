@@ -1,0 +1,341 @@
+/* ======================
+   RESET & GLOBAL
+====================== */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background: linear-gradient(to right,#f5f7fa,#c3cfe2);
+}
+
+/* ======================
+   MENU
+====================== */
+
+.menu{
+  background:#1e293b;
+  padding:15px;
+  text-align:center;
+  box-shadow:0 3px 10px rgba(0,0,0,0.4);
+}
+
+.menu a{
+  color:white;
+  margin:0 12px;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.menu a:hover{
+  color:#38bdf8;
+}
+
+/* ======================
+   TITLE
+====================== */
+
+h1,h2{
+  text-align:center;
+  margin:25px 0;
+  color:#1e293b;
+}
+
+/* ======================
+   BUTTON
+====================== */
+
+button{
+  background:#2563eb;
+  color:white;
+  border:none;
+  padding:10px 22px;
+  border-radius:8px;
+  cursor:pointer;
+  font-size:15px;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#1d4ed8;
+}
+
+/* ======================
+   INPUT
+====================== */
+
+input[type="text"],
+input[type="email"],
+input[type="password"]{
+  width:100%;
+  padding:12px;
+  margin-top:10px;
+  border-radius:8px;
+  border:1px solid #bbb;
+}
+
+/* ======================
+   PRODUCTS
+====================== */
+
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+  padding:30px;
+}
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 5px 15px rgba(0,0,0,0.25);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+}
+
+/* ======================
+   SEARCH
+====================== */
+
+#search{
+  max-width:350px;
+  margin:15px auto;
+  display:block;
+}
+
+/* ======================
+   MESSAGE
+====================== */
+
+#msg{
+  text-align:center;
+  color:red;
+  font-weight:bold;
+}
+
+/* ======================
+   FORM
+====================== */
+
+form{
+  max-width:420px;
+  margin:30px auto;
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+form label{
+  display:block;
+  margin-top:12px;
+}
+
+/* ======================
+   TIMER
+====================== */
+
+.timer{
+  margin-top:60px;
+  text-align:center;
+  font-size:64px;
+  font-weight:bold;
+  color:#1e293b;
+}
+
+.warning{
+  color:red;
+  animation:pulse 1s infinite;
+}
+
+@keyframes pulse{
+  50%{
+    transform:scale(1.1);
+  }
+}
+
+/* ======================
+   FOOTER
+====================== */
+
+footer{
+  background:#1e293b;
+  color:white;
+  text-align:center;
+  padding:15px;
+  margin-top:40px;
+}
+
+/* ======================
+   RESPONSIVE
+====================== */
+
+@media(max-width:600px){
+
+  .menu a{
+    display:block;
+    margin:8px 0;
+  }
+
+  .timer{
+    font-size:48px;
+  }
+}
+/* ======================
+   PROFILE CARD
+====================== */
+
+.profile-card{
+  max-width:400px;
+  background:white;
+  margin:40px auto;
+  padding:30px;
+  border-radius:18px;
+  text-align:center;
+  box-shadow:0 8px 25px rgba(0,0,0,0.3);
+}
+
+.profile-card img{
+  width:150px;
+  height:150px;
+  object-fit:cover;
+  border-radius:50%;
+  border:5px solid #2563eb;
+  margin-bottom:15px;
+}
+
+.profile-card h3{
+  margin:10px 0;
+  color:#1e293b;
+}
+
+.profile-card p{
+  margin:6px 0;
+  color:#444;
+}
+
+.profile-card hr{
+  margin:15px 0;
+}
+/* ===== PROFILE INFO ALIGN ===== */
+
+.info-list{
+  max-width:300px;
+  margin:15px auto;
+}
+
+.info-row{
+  display:flex;
+  padding:6px 0;
+  font-size:16px;
+}
+
+.info-row span:first-child{
+  width:120px;      /* độ rộng cố định cho nhãn */
+  font-weight:600;
+  color:#1e293b;
+}
+
+.info-row span:last-child{
+  color:#444;
+}
+
+
+.info-row span:first-child{
+  font-weight:600;
+  color:#1e293b;
+}
+
+.info-row span:last-child{
+  color:#444;
+}
+/* ===== PROFILE GRID ===== */
+
+.info-list{
+  max-width:320px;
+  margin:20px auto;
+}
+
+.info-item{
+  display:grid;
+  grid-template-columns:120px 1fr;
+  padding:6px 0;
+  font-size:16px;
+}
+
+.label{
+  font-weight:600;
+  color:#1e293b;
+}
+
+.label::after{
+  content: ":";
+  margin-left:6px;
+}
+
+.value{
+  color:#444;
+}
+/* ===== CONTACT PAGE ===== */
+
+.contact-page{
+  max-width:500px;
+  margin:80px auto;
+  padding:30px;
+  background:#ffffff;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
+  text-align:center;
+}
+
+.contact-page h2{
+  margin-bottom:10px;
+  color:#2563eb;
+}
+
+.contact-form{
+  margin-top:20px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.contact-form input,
+.contact-form textarea{
+  padding:10px;
+  font-size:16px;
+  border:1px solid #ccc;
+  border-radius:6px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+  outline:none;
+  border-color:#2563eb;
+}
+
+.contact-form button{
+  padding:10px;
+  background:#2563eb;
+  color:#fff;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  font-size:16px;
+}
+
+.contact-form button:hover{
+  background:#1e40af;
+}
+

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Bài 2 - Form đăng ký</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- MENU -->
+<nav class="menu">
+  <a href="index.html">Trang chủ</a>
+  <a href="baitap01.html">Bài tập 1</a>
+  <a href="baitap02.html">Bài tập 2</a>
+  <a href="baitap03.html">Bài tập 3</a>
+  <a href="baitap14.html">Memory Card Game (Bài 14)</a>
+</nav>
+
+<h2>FORM ĐĂNG KÝ</h2>
+
+<form onsubmit="register(event)">
+  
+  <input type="text" id="fname" placeholder="Họ và tên" required>
+
+  <input type="email" id="femail" placeholder="Email" required>
+
+  <input type="password" id="fpass" placeholder="Mật khẩu" required>
+
+  <label>
+    <input type="checkbox" id="agree">
+    Tôi đồng ý với điều khoản
+  </label>
+
+  <button type="submit">Đăng ký</button>
+
+</form>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Bài 1 - Danh sách sản phẩm</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- MENU -->
+<nav class="menu">
+  <a href="index.html">Trang chủ</a>
+  <a href="baitap01.html">Bài tập 1</a>
+  <a href="baitap02.html">Bài tập 2</a>
+  <a href="baitap03.html">Bài tập 3</a>
+  <a href="baitap14.html">Memory Card Game (Bài 14)</a>
+</nav>
+
+<h2>DANH SÁCH SẢN PHẨM</h2>
+
+<!-- Ô TÌM KIẾM -->
+<div style="text-align:center;">
+  <input type="text" id="search" placeholder="Nhập tên sản phẩm...">
+  <button onclick="searchProduct()">Tìm kiếm</button>
+</div>
+
+<p id="msg"></p>
+
+<!-- HIỂN THỊ SẢN PHẨM -->
+<div class="products" id="productList"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Memory Card Flip Game</title>
+<link rel="stylesheet" href="css/game14.css">
+</head>
+
+<body>
+
+<!-- START SCREEN -->
+<section class="start-screen" id="startScreen">
+  <h2>🎮 Memory Card Game</h2>
+  <button id="startBtn">Bắt đầu chơi</button>
+</section>
+
+<header>
+  <h1>🧠 Memory Card Game</h1>
+  <nav>
+    Level: <span id="level">1</span> |
+    Moves: <span id="moves">0</span> |
+    Time: <span id="time">0</span>s
+    <button id="resetBtn">Reset</button>
+  </nav>
+</header>
+
+<!-- GAME -->
+<main id="gameScreen">
+  <section class="game-board" id="board"></section>
+</main>
+
+<footer>
+  <p>Bài tập 14 - Lập trình Web</p>
+</footer>
+
+<!-- MODAL -->
+<aside class="modal" id="modal">
+  <div class="modal-content">
+    <h2 id="modalTitle"></h2>
+
+    <div class="modal-buttons">
+        <button id="stopBtn">Thoát</button>
+        <button id="nextBtn">Next Level</button>
+    </div>
+    
+  </div>
+</aside>
+
+<script src="js/game14.js"></script>
+</body>
+</html>
